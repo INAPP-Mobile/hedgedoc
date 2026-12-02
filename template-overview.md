@@ -1,6 +1,6 @@
 # Deploy and Host
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/hedgedoc?utm_campaign=hedgedoc)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/hedgedoc-2?utm_campaign=hedgedoc)
 
 ![HedgeDoc feature demonstration page](https://raw.githubusercontent.com/INAPP-Mobile/hedgedoc/main/assets/hedgedoc-features.png)
 

@@ -1,6 +1,6 @@
 # HedgeDoc
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/hedgedoc?utm_campaign=hedgedoc)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/hedgedoc-2?utm_campaign=hedgedoc)
 
 ![HedgeDoc feature demonstration page](assets/hedgedoc-features.png)
 
