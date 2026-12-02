@@ -1,0 +1,1 @@
+{"HD_SESSION_SECRET":{"defaultValue":"${{secret(32)}}","description":"Session secret for HedgeDoc logins. Generated once; changing it logs everyone out.","isOptional":false}}
